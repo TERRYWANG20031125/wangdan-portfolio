@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>王丹 · Wang Dan — 个人作品集</title>
+  <meta name="description" content="王丹个人作品集 — 深圳大学设计硕士（创意策划与设计管理），涵盖虚拟展厅、UI界面、IP、绘本、字体、海报、视频作品。" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- 1. 开场动画（参考图1：深炭黑幕布 + 错落字形弹入） -->
+  <div class="intro-overlay" id="intro-overlay" aria-hidden="true">
+    <div class="intro-wordmark">
+      <span class="intro-char">W</span><span class="intro-char">a</span><span class="intro-char">n</span><span class="intro-char">g</span><span class="intro-space"></span><span class="intro-char">D</span><span class="intro-char serif-quirk">a</span><span class="intro-char">n</span>
+    </div>
+    <div class="intro-sub">王丹 · Portfolio 2026</div>
+  </div>
+
+  <!-- 2. 极简顶部导航 -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#desk" class="nav-brand">Wang Dan</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#index">Index</a>
+        <a href="#works">Works</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. 主界面灵感桌面（每个元素均有实际意义与点击交互，无多余装饰） -->
+    <section id="desk" class="hero-stage" aria-label="个人灵感桌面">
+      <!-- 元素 1：悬挂工牌（点击 3D 翻转查看联系方式与复制邮箱） -->
+      <div class="lanyard-wrap">
+        <div class="lanyard-strap"><span>WANG DAN · SZU</span></div>
+        <div class="badge-flip-scene" id="badge-flip-scene" role="button" tabindex="0" aria-label="点击翻转工牌查看联系方式">
+          <div class="badge-flip-inner">
+            <div class="badge-face badge-front">
+              <div>
+                <div class="badge-slot" aria-hidden="true"></div>
+                <h2 class="badge-name">王丹</h2>
+                <p class="badge-bio">深圳大学设计硕士(推免)<br>创意策划与设计管理</p>
+              </div>
+              <div class="badge-monogram" aria-hidden="true">WD</div>
+              <div class="badge-flip-hint">↻ CLICK TO FLIP</div>
+            </div>
+            <div class="badge-face badge-back">
+              <div>
+                <div class="badge-slot" aria-hidden="true"></div>
+                <div class="badge-back-title">Contact &amp; Status</div>
+                <div class="badge-back-info">
+                  <strong>坐标：</strong>广东深圳 · 南山区<br>
+                  <strong>状态：</strong>随时到岗 / 每周5天<br>
+                  <strong>邮箱：</strong>1978830382@qq.com
+                </div>
+              </div>
+              <button type="button" class="copy-email-btn" id="copy-email-btn">复制邮箱 Copy Email</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 元素 2：黑胶履历唱片（点击旋转 + 轻柔音效 + 轮播三大核心高光） -->
+      <div class="hero-piece vinyl-float">
+        <div class="vinyl-card" id="vinyl-card" role="button" tabindex="0" aria-label="点击旋转唱片切换个人高光">
+          <div class="vinyl-disc"></div>
+          <div class="vinyl-kicker">HIGHLIGHTS</div>
+          <div class="vinyl-title" id="vinyl-title">iQIYI · AI素材</div>
+          <div class="vinyl-desc" id="vinyl-desc">爱奇艺新奇互娱实习<br>30+ 套线上投放视频/图文</div>
+          <span class="vinyl-state" id="vinyl-state">▶ Click to Spin</span>
+        </div>
+      </div>
+
+      <!-- 元素 3：中央手写签名（点击重绘笔迹） -->
+      <div class="hero-center">
+        <h1 style="margin:0;">
+          <button type="button" class="signature-btn" id="signature-btn" title="点击重绘签名">
+            <svg class="signature-svg" viewBox="0 0 320 92" aria-label="Wang Dan">
+              <path class="signature-path" d="M22 24 C28 52, 34 72, 42 72 C50 72, 56 42, 62 36 C68 48, 74 72, 82 70 C90 68, 98 30, 106 18 M108 58 C100 56, 94 64, 98 70 C104 74, 114 64, 116 54 C116 62, 118 70, 124 68 M132 54 C132 64, 132 70, 134 62 C138 52, 148 52, 150 66 C152 70, 156 68, 160 64 M174 54 C164 52, 160 62, 166 68 C172 72, 180 62, 182 54 C180 66, 178 82, 168 84 C160 85, 160 76, 172 70 M204 20 L198 70 M202 22 C226 18, 240 34, 236 52 C232 68, 212 72, 198 70 M258 54 C248 52, 244 62, 250 68 C256 72, 264 62, 266 54 C266 62, 268 70, 274 68 M280 54 C280 64, 280 70, 282 62 C286 52, 296 52, 298 66 C300 70, 306 68, 310 62"/>
+            </svg>
+          </button>
+        </h1>
+        <p class="hero-tagline">I THINK, THEN I BUILD</p>
+        <p class="hero-caption">王丹 · 数字媒体艺术 × 创意策划 × AI 视觉</p>
+      </div>
+
+      <!-- 元素 4：暖金 3D 文件夹（悬停弹出分类卡片，点击直达作品档案馆） -->
+      <div class="hero-piece hero-folder-float">
+        <button type="button" class="folder-3d-btn" id="hero-folder-btn" aria-label="打开 7 个作品分类档案馆">
+          <div class="folder-back"></div>
+          <div class="folder-pop-sheet sheet-1">01 虚拟展厅</div>
+          <div class="folder-pop-sheet sheet-2">02-04 UI·IP·绘本</div>
+          <div class="folder-pop-sheet sheet-3">05-07 字·海·视</div>
+          <div class="folder-front">
+            <span>WORKS</span>
+            <span>07 →</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- 元素 5：浅色 macOS 交互终端（点击底部命令标签实时打字输出简历） -->
+      <div class="hero-piece terminal-float">
+        <div class="light-terminal">
+          <div class="light-term-bar">
+            <div class="traffic-lights">
+              <span class="dot-red"></span>
+              <span class="dot-yellow"></span>
+              <span class="dot-green"></span>
+            </div>
+            <span class="light-term-title">wang-dan — zsh</span>
+            <span style="width:30px;"></span>
+          </div>
+          <div class="light-term-body">
+            <div class="lt-cmd" id="term-active-cmd">~ $ whoami</div>
+            <div class="lt-out" id="term-active-out">深圳大学设计硕士(推免) · 本科数字媒体艺术 1/35 · 2x 国家奖学金</div>
+            <div class="lt-cmd">~ $ <span class="term-cursor"></span></div>
+          </div>
+          <div class="term-tabs" role="tablist" aria-label="终端快捷命令">
+            <button type="button" class="term-tab is-active" data-cmd="whoami">whoami</button>
+            <button type="button" class="term-tab" data-cmd="works">ls works/</button>
+            <button type="button" class="term-tab" data-cmd="awards">awards</button>
+            <button type="button" class="term-tab" data-cmd="tools">tools</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 元素 6：瑞士网格展览票根（点击盖章 CHECKED IN 并跳转 7 大作品目录） -->
+      <div class="hero-piece ticket-float">
+        <button type="button" class="ticket-stub" id="ticket-stub" aria-label="点击检票前往作品目录">
+          <div class="ticket-spine">ADMIT ONE</div>
+          <div class="ticket-center">
+            <div class="ticket-head">PORTFOLIO<br>EXHIBITION</div>
+            <div class="ticket-meta-row">
+              <span>SHENZHEN · SZU</span>
+              <span>01 — 07</span>
+            </div>
+          </div>
+          <div class="ticket-barcode">
+            <div class="barcode-lines" aria-hidden="true"></div>
+          </div>
+          <span class="ticket-stamp" aria-hidden="true">CHECKED IN ✓</span>
+        </button>
+      </div>
+
+      <!-- 元素 7：哑光黑 7x7 LED 点阵（点击切换 4 大数字媒体专业方向） -->
+      <div class="hero-piece led-float">
+        <button type="button" class="led-matrix-btn" id="led-matrix-btn" aria-label="点击切换专业方向点阵图标" title="点击切换专业方向"></button>
+        <span class="led-mode-tag" id="led-mode-tag">MODE · SPATIAL</span>
+      </div>
+    </section>
+
+    <!-- 4. 01 / INDEX：7 列菱形作品目录 -->
+    <section id="index" class="section-block reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 / Table of Contents</div>
+            <h2 class="section-title">作品目录</h2>
+          </div>
+          <div class="section-hint">点击任意分类，直达下方对应作品文件夹</div>
+        </div>
+        <div class="toc-sheet">
+          <div id="toc-grid" class="toc-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 02 / ARCHIVE：macOS Finder 作品档案馆 -->
+    <section id="works" class="section-block reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 / Interactive Archive</div>
+            <h2 class="section-title">作品档案馆</h2>
+          </div>
+          <div class="section-hint">7 个分类结构已就绪，作品内容暂空待填充</div>
+        </div>
+        <div class="finder-window">
+          <div class="finder-toolbar">
+            <div class="finder-left">
+              <div class="traffic-lights" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+              </div>
+              <span class="finder-path" id="finder-path">~/wangdan/works</span>
+            </div>
+            <button type="button" class="finder-btn" id="finder-back-btn">← 返回全部目录</button>
+          </div>
+          <div class="finder-body">
+            <aside class="finder-sidebar" id="finder-sidebar" aria-label="作品分类侧边栏"></aside>
+            <div class="finder-content" id="finder-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 03 / PROFILE：瑞士杂志网格履历排版 -->
+    <section id="about" class="section-block reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 / Profile &amp; Resume</div>
+            <h2 class="section-title">关于王丹</h2>
+          </div>
+          <div class="section-hint">广东深圳 · 南山区 · 随时到岗 / 每周可实习5天</div>
+        </div>
+
+        <div class="editorial-resume">
+          <div>
+            <div class="resume-group">
+              <h3 class="resume-label">Education · 教育背景</h3>
+              <div id="resume-edu"></div>
+            </div>
+            <div class="resume-group">
+              <h3 class="resume-label">Internship · 实习经历</h3>
+              <div id="resume-intern"></div>
+            </div>
+            <div class="resume-group">
+              <h3 class="resume-label">Selected Projects · 代表项目</h3>
+              <div id="resume-projects"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="resume-group">
+              <h3 class="resume-label">Honors &amp; Awards · 荣誉奖项</h3>
+              <div id="resume-awards"></div>
+            </div>
+            <div class="resume-group">
+              <h3 class="resume-label">Toolkit &amp; Traits · 工具与特质</h3>
+              <div class="skills-grid" id="skills-grid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="social-links">
+        <a href="mailto:1978830382@qq.com">{Email}</a>
+        <a href="#desk">{小红书}</a>
+        <a href="#desk">{Behance}</a>
+        <a href="#desk">{Figma}</a>
+        <button type="button" class="replay-btn" id="replay-intro-btn">{重播开场动画 ↻}</button>
+      </div>
+      <div class="footer-meta">22.5431°N 114.0579°E · Shenzhen · Wang Dan Portfolio</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 8. 空作品位详情预览弹窗 -->
+  <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <span id="modal-path">01 虚拟展厅 / SLOT 01</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="关闭弹窗">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-cover-placeholder">
+          <div>
+            <div style="font-size:14px;color:#44403c;margin-bottom:4px;">作品主视觉 / 封面大图区域</div>
+            <div>推荐比例 16:9 · 支持高清图 / 视频 / 交互嵌入</div>
+          </div>
+        </div>
+        <h3 id="modal-title" style="margin:0 0 12px;font-size:20px;"></h3>
+        <div class="modal-skeleton-grid">
+          <div class="modal-meta-box"><small>YEAR</small><strong>2026</strong></div>
+          <div class="modal-meta-box"><small>ROLE</small><strong>独立设计 / 主创</strong></div>
+          <div class="modal-meta-box"><small>TOOLS</small><strong>Figma / AI / 剪映</strong></div>
+        </div>
+        <p id="modal-desc" style="margin:0;font-size:14px;color:#57534e;line-height:1.75;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
